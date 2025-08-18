@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>E.E. PEI Adherbal de Paula Ferreira</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a href="#conteudo" class="skip-nav">Pular para o conteúdo</a>
+
+  <header>
+    <div class="acessibilidade" role="region" aria-label="Menu de acessibilidade">
+      <button onclick="aumentarFonte()" aria-label="Aumentar fonte">A+</button>
+      <button onclick="diminuirFonte()" aria-label="Diminuir fonte">A-</button>
+      <button onclick="alternarContraste()" aria-label="Ativar ou desativar alto contraste">Alto Contraste</button>
+    </div>
+    <h1>E.E. PEI Adherbal de Paula Ferreira</h1>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo" role="main">
+    <section id="sobre">
+      <h2>Quem foi Adherbal de Paula Ferreira?</h2>
+      <p>Adherbal de Paula Ferreira foi um importante educador brasileiro que dá nome à nossa escola.</p>
+      <img src="adherbal.png" alt="Retrato de Adherbal de Paula Ferreira" class="img-centralizada" />
+      <button id="abrir-modal" aria-haspopup="dialog" aria-controls="modal">Saiba mais</button>
+    </section>
+
+    <section id="galeria">
+      <h2>Galeria da Escola</h2>
+      <div class="grid-galeria">
+        <figure>
+          <img src="escola.png" alt="Fachada da escola com letreiro 'Adherbal'">
+          <figcaption>Fachada da escola</figcaption>
+        </figure>
+        <figure>
+          <img src="escola2.png" alt="Vista superior da fachada ao entardecer">
+          <figcaption>Fachada ao entardecer</figcaption>
+        </figure>
+        <figure>
+          <img src="escola3.png" alt="Corredor interno com janela e escada">
+          <figcaption>Corredor interno</figcaption>
+        </figure>
+        <figure>
+          <img src="escola4.png" alt="Vista lateral do prédio da escola">
+          <figcaption>Vista lateral</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p><strong>Endereço:</strong> Avenida Peixoto Gomide, 126 – Centro, Itapetininga - SP</p>
+      <p><strong>Telefone:</strong> (15) 3271-0418</p>
+      <p><strong>E-mail:</strong> <a href="mailto:E015088A@SEE.SP.GOV.BR">E015088A@SEE.SP.GOV.BR</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 E.E. PEI Adherbal de Paula Ferreira</p>
+  </footer>
+
+  <!-- Modal acessível -->
+  <div id="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-titulo">
+    <div class="modal-content" role="document">
+      <h3 id="modal-titulo">Sobre a Escola</h3>
+      <p>A E.E. PEI Adherbal de Paula Ferreira é uma instituição de ensino tradicional em Itapetininga, dedicada à formação de jovens com qualidade e inclusão.</p>
+      <button id="fechar-modal" aria-label="Fechar modal">Fechar</button>
+    </div>
+  </div>
+</body>
+</html>
